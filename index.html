@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday!</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="stars"></div>
+
+    <main class="card">
+        <div class="emoji">🎂</div>
+
+        <p class="small-text">SPECIAL DAY</p>
+
+        <h1>З Днем Народження!</h1>
+
+        <h2>Настя❤️</h2>
+
+        <p class="message">
+            Сьогодні твій особливий день!
+            Бажаю тобі безліч щасливих моментів,
+            здійснення мрій та справжнього щастя!
+        </p>
+
+        <button onclick="showMessage()">
+            Натисни на мене ✨
+        </button>
+
+        <p id="secret"></p>
+
+        <div class="footer">
+            Made with ❤️ by your programmer
+        </div>
+    </main>
+
+    <script>
+        function showMessage() {
+            document.getElementById("secret").innerText =
+            "Ти неймовірна! Нехай кожен день буде особливим! ❤️";
+        }
+    </script>
+
+</body>
+</html>
